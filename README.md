@@ -4,6 +4,10 @@ Starter untuk bikin blok kota 3D interaktif di browser. Contohnya **Blok Kenari*
 
 ## Coba demo
 
+**[Buka Blok Kenari online](https://syaibn.github.io/peta-kota-3d-starter/)** · [Laporkan masalah](https://github.com/SyaiBN/peta-kota-3d-starter/issues).
+
+Versi offline:
+
 1. Unduh repo sebagai ZIP lewat **Code → Download ZIP**, lalu ekstrak.
 2. Buka [dist/Blok-Kenari.html](dist/Blok-Kenari.html) di browser dengan WebGL. Buka file yang sudah diunduh, bukan halaman kode GitHub.
 3. **Orbit** untuk memutar kamera, **Jalan** untuk menelusuri rute, dan **Malam** atau **Hujan** untuk mengubah suasana.
