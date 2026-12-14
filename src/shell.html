@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blok Kenari · Peta Kota 3D Starter</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#15272b;color:#f6eedf;font:14px system-ui,sans-serif;overscroll-behavior:none}
+body{overflow:hidden}canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+.shade{position:fixed;inset:0;background:linear-gradient(145deg,#152a2edc,transparent 38%),linear-gradient(0deg,#0f211fe0,transparent 24%);pointer-events:none}
+header{position:fixed;top:max(23px,env(safe-area-inset-top));left:clamp(19px,4vw,64px);width:min(345px,76vw);text-shadow:0 2px 13px #1b3030}
+strong.brand{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#ffeac0}
+h1{font:normal clamp(38px,6vw,74px)/.97 Georgia,serif;letter-spacing:-.052em;margin:9px 0 10px}
+header p{font-size:13px;line-height:1.45;max-width:245px;color:#edf0dc;margin:0}
+.panel{background:#132d2de9;border:1px solid #dfedcc38;border-radius:16px;box-shadow:0 12px 30px #14272039;backdrop-filter:blur(9px)}
+.dock{position:fixed;bottom:max(22px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;gap:4px;padding:5px;white-space:nowrap}
+button{appearance:none;border:none;background:none;border-radius:11px;color:#f5edd8;font:600 13px system-ui;min-height:41px;padding:8px 13px;cursor:pointer}
+button[aria-pressed=true],#play{background:#eed6a9;color:#23382d}
+button:hover:not([aria-pressed=true]):not(#play){background:#3c5550}
+button:focus-visible,input:focus-visible,canvas:focus-visible{outline:2px solid #ffe3a6;outline-offset:-2px}
+#route-panel{position:fixed;bottom:84px;left:50%;transform:translateX(-50%);width:min(390px,91vw);padding:9px 12px 10px}
+#route-panel label{font-size:12px;font-weight:650}
+#route-panel span{color:#b8c9bb;font-size:11px;margin-left:7px}
+#progress{display:block;width:100%;accent-color:#efd7a6;margin:7px 0 3px}
+#play{float:right;min-height:26px;padding:3px 10px;font-size:11px}
+#zoom{position:fixed;right:clamp(10px,3vw,45px);top:42%;padding:3px;display:grid}
+#zoom button{min-width:38px;padding:0;font-weight:500;font-size:21px}
+#note{position:fixed;right:18px;bottom:22px;color:#d9e8d4;font-size:11px;margin:0}
+#failure{position:fixed;inset:0;display:grid;place-items:center;background:#152829;padding:20px;text-align:center}
+#failure[hidden],#route-panel[hidden]{display:none}
+@media(max-width:680px){#note{display:none}header p{max-width:207px}#zoom{top:47%}.dock{bottom:max(19px,env(safe-area-inset-bottom))}}
+@media(max-height:490px){header p{display:none}h1{font-size:33px}.dock{bottom:8px}#route-panel{bottom:61px}}
+</style>
+</head>
+<body>
+<canvas id="scene" tabindex="0" aria-label="Model 3D. Pakai panah untuk memutar kamera atau gunakan tombol Jalan."></canvas><div class="shade" aria-hidden="true"></div>
+<header><strong class="brand">Peta Kota 3D / Demo 01</strong><h1 id="name">Blok Kenari</h1><p id="description"></p></header>
+<div id="zoom" class="panel"><button id="plus" aria-label="Perbesar">+</button><button id="minus" aria-label="Perkecil">−</button></div>
+<section id="route-panel" class="panel" hidden><button id="play">Mulai</button><label for="progress">Rute pejalan kaki</label><span id="route-meters"></span><input id="progress" type="range" min="0" max="1000" value="0"></section>
+<nav aria-label="Mode kamera dan cuaca" class="dock panel"><button id="orbit" aria-pressed="true">Orbit</button><button id="walk" aria-pressed="false">Jalan</button><button id="night" aria-pressed="false">Malam</button><button id="rain" aria-pressed="false">Hujan</button></nav>
+<p id="note">Seret untuk memutar · gulir untuk zoom</p>
+<div id="failure" hidden><div><h2>3D belum bisa dimuat</h2><p id="failure-detail">Coba di browser dengan WebGL aktif.</p></div></div>
+<output id="stats" hidden></output>
+<!-- EMBED -->
+</body>
+</html>

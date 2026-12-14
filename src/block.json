@@ -1,0 +1,18 @@
+{
+  "name": "Blok Kenari",
+  "description": "Satu blok kota fiktif. Kedai kecil, kantor lama, dan taman yang menyala setelah hujan.",
+  "size": [76, 66],
+  "seed": 417,
+  "park": { "center": [6, 1], "size": [25, 20] },
+  "buildings": [
+    { "name": "Kedai Kenari", "center": [-22, -13], "size": [12, 10], "floors": 2, "wall": "#d19771", "roof": "#85483f", "kind": "tile" },
+    { "name": "Studio Cetak", "center": [-8, -15.4], "size": [12, 11], "floors": 3, "wall": "#859d8c", "roof": "#657c77", "kind": "flat" },
+    { "name": "Balai Baca", "center": [9, -15.4], "size": [18, 11], "floors": 2, "wall": "#cbb795", "roof": "#76624c", "kind": "tile" },
+    { "name": "Hunian Susun", "center": [24, -12], "size": [9, 13], "floors": 4, "wall": "#8993a3", "roof": "#4f656e", "kind": "flat" },
+    { "name": "Bengkel Sepeda", "center": [-22, 1], "size": [12, 10], "floors": 1, "wall": "#abb492", "roof": "#70564f", "kind": "flat" },
+    { "name": "Rumah Sudut", "center": [-22, 13], "size": [12, 10], "floors": 2, "wall": "#d3c6a5", "roof": "#a05743", "kind": "tile" },
+    { "name": "Arsip Kota", "center": [24, 5], "size": [9, 13], "floors": 3, "wall": "#9ea7aa", "roof": "#4c636b", "kind": "flat" },
+    { "name": "Toko Bunga", "center": [23, 16], "size": [10, 7], "floors": 1, "wall": "#be987e", "roof": "#865750", "kind": "tile" }
+  ],
+  "walk": [[-29, 21], [-23, 21], [-13, 21], [-5, 18], [-5, 10], [-5, 2], [0, 1], [7, 1], [13, 1]]
+}
